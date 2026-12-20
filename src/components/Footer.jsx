@@ -1,9 +1,11 @@
+
 import "./Footer.css";
+import businessData from "../businessData";
 
 function Footer() {
-  const phoneNumber = "918225876121";
-  const whatsappNumber = "918225876121";
-  const email = "saxenanikhar10@gmail.com";
+  const phoneNumber = "919993944134";
+  const whatsappNumber = businessData.whatsapp;
+  const email = businessData.email;
 
   return (
     <footer id="contact" className="footer">
@@ -17,7 +19,12 @@ function Footer() {
           </p>
 
           <div className="social-links">
-            <a href="#" aria-label="Instagram">
+            <a
+              href={businessData.instagram}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+            >
               Instagram
             </a>
 
@@ -33,7 +40,6 @@ function Footer() {
 
         <div className="footer-column">
           <h3>Quick Links</h3>
-
           <a href="#home">Home</a>
           <a href="#tours">Tours</a>
           <a href="#services">Services</a>
@@ -43,7 +49,6 @@ function Footer() {
 
         <div className="footer-column">
           <h3>Our Services</h3>
-
           <a href="#services">Taxi Service</a>
           <a href="#tours">Tour Packages</a>
           <a href="#services">Hotel Booking</a>
@@ -54,7 +59,7 @@ function Footer() {
           <h3>Contact Us</h3>
 
           <a href={`tel:+${phoneNumber}`}>
-            📞 8225876121
+            📞 +91 99939 44134
           </a>
 
           <a
@@ -69,8 +74,8 @@ function Footer() {
             ✉️ {email}
           </a>
 
-          <p>📍 Delhi Cantt, Delhi</p>
-          <p>🕐 24 Hours Available</p>
+          <p>📍 {businessData.address}</p>
+          <p>🕐 {businessData.availability}</p>
         </div>
       </div>
 
