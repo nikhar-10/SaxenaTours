@@ -1,5 +1,7 @@
+
 import { useEffect, useState } from "react";
 import "./BookingForm.css";
+import businessData from "../businessData";
 
 function BookingForm({
   selectedDestination,
@@ -51,7 +53,7 @@ Travellers: ${formData.travellers}
 Vehicle: ${formData.vehicle}
 ${selectedService ? `Service: ${selectedService}` : ""}`;
 
-    const whatsappUrl = `https://wa.me/918225876121?text=${encodeURIComponent(
+    const whatsappUrl = `https://wa.me/${businessData.whatsapp}?text=${encodeURIComponent(
       message
     )}`;
 
@@ -63,29 +65,23 @@ ${selectedService ? `Service: ${selectedService}` : ""}`;
   return (
     <section id="booking" className="booking-section">
       <div className="booking-container">
-
         <div className="booking-intro">
           <p>PLAN YOUR JOURNEY</p>
-
           <h2>Where Would You Like To Go?</h2>
-
           <span>
             Share your travel details and we will help you plan your journey.
           </span>
         </div>
 
         <form className="booking-form" onSubmit={handleSubmit}>
-
           {selectedService && (
             <div className="selected-service">
-              <strong>Selected Service:</strong>{" "}
-              {selectedService}
+              <strong>Selected Service:</strong> {selectedService}
             </div>
           )}
 
           <div className="form-group">
             <label htmlFor="name">Your Name</label>
-
             <input
               id="name"
               name="name"
@@ -99,7 +95,6 @@ ${selectedService ? `Service: ${selectedService}` : ""}`;
 
           <div className="form-group">
             <label htmlFor="phone">Phone Number</label>
-
             <input
               id="phone"
               name="phone"
@@ -113,7 +108,6 @@ ${selectedService ? `Service: ${selectedService}` : ""}`;
 
           <div className="form-group">
             <label htmlFor="destination">Destination</label>
-
             <input
               id="destination"
               name="destination"
@@ -127,7 +121,6 @@ ${selectedService ? `Service: ${selectedService}` : ""}`;
 
           <div className="form-group">
             <label htmlFor="travelDate">Travel Date</label>
-
             <input
               id="travelDate"
               name="travelDate"
@@ -140,7 +133,6 @@ ${selectedService ? `Service: ${selectedService}` : ""}`;
 
           <div className="form-group">
             <label htmlFor="travellers">Travellers</label>
-
             <select
               id="travellers"
               name="travellers"
@@ -158,7 +150,6 @@ ${selectedService ? `Service: ${selectedService}` : ""}`;
 
           <div className="form-group">
             <label htmlFor="vehicle">Vehicle</label>
-
             <select
               id="vehicle"
               name="vehicle"
@@ -169,23 +160,15 @@ ${selectedService ? `Service: ${selectedService}` : ""}`;
               <option value="">Select vehicle</option>
               <option value="Sedan">Sedan</option>
               <option value="SUV">SUV</option>
-              <option value="Tempo Traveller">
-                Tempo Traveller
-              </option>
+              <option value="Tempo Traveller">Tempo Traveller</option>
               <option value="Bus">Bus</option>
-              <option value="Current Available">
-                Current Available
-              </option>
+              <option value="Current Available">Current Available</option>
             </select>
           </div>
 
-          <button
-            type="submit"
-            className="booking-submit"
-          >
+          <button type="submit" className="booking-submit">
             Send Travel Enquiry →
           </button>
-
         </form>
       </div>
     </section>
