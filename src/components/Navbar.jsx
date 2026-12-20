@@ -1,7 +1,9 @@
+
 import "./Navbar.css";
+import businessData from "../businessData";
 
 function Navbar() {
-  const phoneNumber = "918225876121";
+  const phoneNumber = "919993944134";
 
   return (
     <nav>
@@ -24,7 +26,7 @@ function Navbar() {
         </a>
 
         <a
-          href={`https://wa.me/${phoneNumber}`}
+          href={`https://wa.me/${businessData.whatsapp}`}
           target="_blank"
           rel="noopener noreferrer"
           className="nav-button whatsapp-button"
