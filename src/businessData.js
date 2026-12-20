@@ -1,13 +1,14 @@
+
 const businessData = {
   name: "Saxena Musafir Tour & Travels",
 
-  phone1: "8225876121",
+  phone1: "9993944134",
 
-  phone2: "6397519820",
+  phone2: "9993944134",
 
-  whatsapp: "918225876121",
+  whatsapp: "919993944134",
 
-  email: "saxenanikhar10@gmail.com",
+  email: "musafir.tourntravelss27@gmail.com",
 
   address: "Delhi Cantt, Delhi",
 
@@ -15,7 +16,7 @@ const businessData = {
 
   owner: "Prakhar Saxena",
 
-  instagram: "https://www.instagram.com/prakhar10saxena",
+  instagram: "https://www.instagram.com/musafirtourandtravelss?lqvp=em1zcWtybDZ4NDM2",
 };
 
 export default businessData;
